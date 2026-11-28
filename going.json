@@ -1,24 +1,23 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-11-28T09:38:49",
+  "fetched_at": "2026-11-28T17:52:44",
   "going": {
     "2026-11-28": {
-      "Newbury": "Good to Soft (Good in places)",
-      "Newcastle": "Good (Good to Soft in places)",
-      "Bangor-on-Dee": "Good to Soft (Good in places)",
-      "Doncaster": "Good",
+      "Newbury": "Good (Good to Soft in places)",
+      "Newcastle": "Soft",
+      "Bangor-on-Dee": "Soft (Good to Soft in places)",
+      "Doncaster": "Good to Soft",
       "Southwell": "Standard",
-      "Fairyhouse": "Yielding (Good to Yielding in places)"
+      "Fairyhouse": "Yielding"
     },
     "2026-11-29": {
       "Carlisle": "Good to soft-good in places",
-      "Leicester": "Good to firm-firm in places; home straight: good to soft; (inspection 9.30am wednesday)",
-      "Fairyhouse": "Yielding-good to yielding in places on chase course",
-      "Ffos Las": "Good to soft"
+      "Ffos Las": "Good to soft",
+      "Fairyhouse": "Yielding-good to yielding in places on chase course"
     },
     "2026-11-30": {
       "Ayr": "Soft-good to soft in places",
-      "Plumpton": "Good-good to soft in places",
+      "Plumpton": "Good",
       "Kempton Park": "Standard to slow",
       "Wolverhampton": "Standard"
     },
@@ -43,6 +42,12 @@
       "Southwell": "Standard",
       "Wincanton": "Good to firm-firm in places",
       "Thurles": "Good-good to yielding in places on hurdle course"
+    },
+    "2026-12-04": {
+      "Sandown Park": "Good-good to soft in places on hurdle course",
+      "Exeter": "Good-good to firm in places",
+      "Uttoxeter": "Good-good to soft in places",
+      "Newcastle": "Standard"
     }
   }
 }
