@@ -1,24 +1,24 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-11-29T03:51:45",
+  "fetched_at": "2026-11-29T12:49:43",
   "going": {
     "2026-11-29": {
-      "Carlisle": "Good to soft-good in places",
-      "Ffos Las": "Good to soft",
-      "Fairyhouse": "Yielding-good to yielding in places on chase course"
+      "Carlisle": "Good to Soft (Soft in places)",
+      "Ffos Las": "Good to Soft",
+      "Fairyhouse": "Yielding (Good to Yielding in places)"
     },
     "2026-11-30": {
       "Ayr": "Soft-good to soft in places",
-      "Plumpton": "Good",
+      "Plumpton": "Good to soft-good in places",
       "Kempton Park": "Standard to slow",
       "Wolverhampton": "Standard"
     },
     "2026-12-01": {
       "Sedgefield": "Good-good to firm in places",
-      "Southwell": "Good",
+      "Southwell": "Good-good to soft in places",
       "Kempton Park": "Standard to slow",
       "Wolverhampton": "Standard",
-      "Clonmel": "Hurdle: yielding-yielding to soft in places; chase: yielding to soft-soft in places"
+      "Clonmel": "Hurdle: yielding to soft; chase: soft"
     },
     "2026-12-02": {
       "Catterick": "Good-good to firm in places",
