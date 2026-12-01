@@ -1,13 +1,7 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-11-30T12:43:10",
+  "fetched_at": "2026-12-01T03:24:56",
   "going": {
-    "2026-11-30": {
-      "Plumpton": "Good to Soft (Good in places)",
-      "Kempton Park": "Standard / Slow",
-      "Wolverhampton": "Standard",
-      "Ayr": "Soft-good to soft in places"
-    },
     "2026-12-01": {
       "Sedgefield": "Good-good to firm in places",
       "Southwell": "Good-good to soft in places",
@@ -34,7 +28,19 @@
       "Sandown Park": "Good-good to soft in places on hurdle course",
       "Exeter": "Good-good to firm in places",
       "Uttoxeter": "Good-good to soft in places",
+      "Newcastle": "Standard",
+      "Dundalk": "Standard"
+    },
+    "2026-12-05": {
+      "Sandown Park": "Good-good to soft in places on hurdle course",
+      "Aintree": "Good-good to soft in places on national course",
+      "Wetherby": "Good to soft-good in places",
+      "Chepstow": "Good-good to firm in places",
       "Newcastle": "Standard"
+    },
+    "2026-12-06": {
+      "Huntingdon": "Good",
+      "Kelso": "Good to soft"
     }
   }
 }
