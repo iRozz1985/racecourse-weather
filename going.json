@@ -1,28 +1,28 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-01T03:24:56",
+  "fetched_at": "2026-12-01T21:43:18",
   "going": {
     "2026-12-01": {
-      "Sedgefield": "Good-good to firm in places",
-      "Southwell": "Good-good to soft in places",
-      "Kempton Park": "Standard to slow",
+      "Sedgefield": "Good (Good to Firm in places)",
+      "Southwell": "Good to Soft (Good in places)",
+      "Kempton Park": "Standard / Slow",
       "Wolverhampton": "Standard",
-      "Clonmel": "Hurdle: yielding to soft; chase: soft"
+      "Clonmel": "Yielding to Soft"
     },
     "2026-12-02": {
       "Catterick": "Good-good to firm in places",
-      "Haydock Park": "Good-good to soft in places",
+      "Haydock Park": "Hurdle: good-good to soft in places; chase: good to soft-good in places",
       "Newcastle": "Standard",
       "Southwell": "Standard",
       "Dundalk": "Standard"
     },
     "2026-12-03": {
       "Chelmsford City": "Standard",
-      "Leicester": "Good to firm-firm in places; home straight: good to soft",
-      "Market Rasen": "Good to soft-good in places",
+      "Leicester": "Good to firm; home straight: good to soft",
+      "Market Rasen": "Good to soft-soft in places",
       "Southwell": "Standard",
-      "Wincanton": "Good to firm-firm in places",
-      "Thurles": "Good-good to yielding in places on hurdle course"
+      "Wincanton": "Good to firm",
+      "Thurles": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places"
     },
     "2026-12-04": {
       "Sandown Park": "Good-good to soft in places on hurdle course",
@@ -32,15 +32,23 @@
       "Dundalk": "Standard"
     },
     "2026-12-05": {
-      "Sandown Park": "Good-good to soft in places on hurdle course",
+      "Sandown Park": "Hurdle: good to soft-soft in places; chase: good-good to soft in places",
       "Aintree": "Good-good to soft in places on national course",
       "Wetherby": "Good to soft-good in places",
-      "Chepstow": "Good-good to firm in places",
-      "Newcastle": "Standard"
+      "Chepstow": "Good-good to firm in places on hurdle course",
+      "Newcastle": "Standard",
+      "Navan": "Yielding-good to yielding in places"
     },
     "2026-12-06": {
       "Huntingdon": "Good",
+      "Cork": "Soft-yielding to soft in places",
       "Kelso": "Good to soft"
+    },
+    "2026-12-07": {
+      "Lingfield Park": "Standard",
+      "Wolverhampton": "Standard",
+      "Ffos Las": "Good to soft-soft in places",
+      "Musselburgh": "Soft"
     }
   }
 }
