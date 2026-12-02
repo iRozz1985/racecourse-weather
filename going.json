@@ -1,33 +1,26 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-01T21:43:18",
+  "fetched_at": "2026-12-02T17:09:10",
   "going": {
-    "2026-12-01": {
-      "Sedgefield": "Good (Good to Firm in places)",
-      "Southwell": "Good to Soft (Good in places)",
-      "Kempton Park": "Standard / Slow",
-      "Wolverhampton": "Standard",
-      "Clonmel": "Yielding to Soft"
-    },
     "2026-12-02": {
-      "Catterick": "Good-good to firm in places",
-      "Haydock Park": "Hurdle: good-good to soft in places; chase: good to soft-good in places",
-      "Newcastle": "Standard",
+      "Haydock Park": "Good to Soft (Good in places)",
+      "Catterick": "Good (Good to Firm in places)",
       "Southwell": "Standard",
+      "Newcastle": "Standard",
       "Dundalk": "Standard"
     },
     "2026-12-03": {
-      "Chelmsford City": "Standard",
-      "Leicester": "Good to firm; home straight: good to soft",
       "Market Rasen": "Good to soft-soft in places",
-      "Southwell": "Standard",
       "Wincanton": "Good to firm",
+      "Leicester": "Good to firm; home straight: good to soft-soft in places",
+      "Southwell": "Standard",
+      "Chelmsford City": "Standard",
       "Thurles": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places"
     },
     "2026-12-04": {
-      "Sandown Park": "Good-good to soft in places on hurdle course",
+      "Sandown Park": "Chase: good-good to soft in places; hurdle: soft-good to soft in places",
+      "Uttoxeter": "Good to soft-good in places",
       "Exeter": "Good-good to firm in places",
-      "Uttoxeter": "Good-good to soft in places",
       "Newcastle": "Standard",
       "Dundalk": "Standard"
     },
@@ -45,10 +38,15 @@
       "Kelso": "Good to soft"
     },
     "2026-12-07": {
+      "Musselburgh": "Soft",
+      "Ffos Las": "Soft",
       "Lingfield Park": "Standard",
-      "Wolverhampton": "Standard",
-      "Ffos Las": "Good to soft-soft in places",
-      "Musselburgh": "Soft"
+      "Wolverhampton": "Standard"
+    },
+    "2026-12-08": {
+      "Fontwell Park": "Soft",
+      "Southwell": "Standard",
+      "Wolverhampton": "Standard"
     }
   }
 }
