@@ -1,26 +1,26 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-04T09:51:22",
+  "fetched_at": "2026-12-04T18:34:35",
   "going": {
     "2026-12-04": {
-      "Sandown Park": "Soft (G/S Places (Chase), Good, H Places (Hurdle), Soft)",
-      "Uttoxeter": "Good (Good in Places)",
-      "Exeter": "Good (G/F Places)",
+      "Sandown Park": "Soft (Heavy in Places)",
+      "Uttoxeter": "Good to Soft (Good in places)",
+      "Exeter": "Good (Good to Firm in Places)",
       "Newcastle": "Standard",
       "Dundalk": "Standard"
     },
     "2026-12-05": {
-      "Sandown Park": "Chase: good to soft-good in places; hurdle: soft-heavy in places",
-      "Aintree": "Good-good to soft in places",
-      "Wetherby": "Good to soft-good in places",
+      "Sandown Park": "Chase: good-good to soft in places; hurdle: soft-heavy in places",
+      "Aintree": "Good-good to soft in places; grand national: good to soft-good in places",
+      "Wetherby": "Good-good to soft in places",
       "Chepstow": "Hurdle: good; chase: good to soft-good in places",
       "Newcastle": "Standard",
       "Navan": "Hurdle: good to yielding-yielding in places; chase: yielding-good to yielding in places"
     },
     "2026-12-06": {
-      "Huntingdon": "Good",
+      "Huntingdon": "Good-good to soft in places",
       "Kelso": "Good to soft",
-      "Cork": "Soft-yielding to soft in places"
+      "Cork": "Yielding to soft"
     },
     "2026-12-07": {
       "Musselburgh": "Soft",
@@ -35,11 +35,17 @@
       "Punchestown": "Good to yielding"
     },
     "2026-12-09": {
-      "Leicester": "Good-good to firm in places; home straight: soft-good to soft in places",
+      "Leicester": "Good; home straight: good to soft",
       "Hexham": "Good",
       "Lingfield Park": "Standard",
       "Kempton Park": "Standard to slow",
       "Dundalk": "Standard"
+    },
+    "2026-12-10": {
+      "Warwick": "Good to soft",
+      "Taunton": "Good to firm-good in places",
+      "Newcastle": "Good to soft-good in places",
+      "Chelmsford City": "Standard"
     }
   }
 }
