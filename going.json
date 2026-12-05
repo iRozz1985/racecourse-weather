@@ -1,16 +1,9 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-04T18:34:35",
+  "fetched_at": "2026-12-05T01:28:20",
   "going": {
-    "2026-12-04": {
-      "Sandown Park": "Soft (Heavy in Places)",
-      "Uttoxeter": "Good to Soft (Good in places)",
-      "Exeter": "Good (Good to Firm in Places)",
-      "Newcastle": "Standard",
-      "Dundalk": "Standard"
-    },
     "2026-12-05": {
-      "Sandown Park": "Chase: good-good to soft in places; hurdle: soft-heavy in places",
+      "Sandown Park": "Chase: good to soft-soft in places; hurdle: soft-heavy in places",
       "Aintree": "Good-good to soft in places; grand national: good to soft-good in places",
       "Wetherby": "Good-good to soft in places",
       "Chepstow": "Hurdle: good; chase: good to soft-good in places",
