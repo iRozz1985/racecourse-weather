@@ -1,23 +1,23 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-05T09:34:54",
+  "fetched_at": "2026-12-05T18:32:12",
   "going": {
     "2026-12-05": {
-      "Sandown Park": "Soft (Heavy in places)",
-      "Aintree": "Good (Good to Soft in Places)",
+      "Sandown Park": "Good to Soft",
+      "Aintree": "Good (Good to Soft in places)",
       "Wetherby": "Good (Good to Soft in places)",
-      "Chepstow": "Good (Good)",
+      "Chepstow": "Good",
       "Newcastle": "Standard",
       "Navan": "Good to Yielding (Yielding in places)"
     },
     "2026-12-06": {
       "Huntingdon": "Good-good to soft in places",
-      "Kelso": "Good to soft",
-      "Cork": "Yielding to soft"
+      "Kelso": "Good to soft-good in places (prec inspection 8am)",
+      "Cork": "Yielding to soft-yielding in places"
     },
     "2026-12-07": {
-      "Musselburgh": "Soft",
-      "Ffos Las": "Soft",
+      "Musselburgh": "Good to soft",
+      "Ffos Las": "Good to soft-soft in places",
       "Lingfield Park": "Standard",
       "Wolverhampton": "Standard"
     },
@@ -39,6 +39,12 @@
       "Taunton": "Good to firm-good in places",
       "Newcastle": "Good to soft-good in places",
       "Chelmsford City": "Standard"
+    },
+    "2026-12-11": {
+      "Cheltenham": "Good",
+      "Doncaster": "Good",
+      "Southwell": "Standard",
+      "Bangor-on-Dee": "Hurdle: good to soft; chase: soft"
     }
   }
 }
