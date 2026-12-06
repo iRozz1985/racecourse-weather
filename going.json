@@ -1,10 +1,10 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-06T08:24:55",
+  "fetched_at": "2026-12-06T17:19:52",
   "going": {
     "2026-12-06": {
       "Huntingdon": "Good (Good to Soft in places)",
-      "Kelso": "Good to Soft (Good in places)",
+      "Kelso": "Good to Soft",
       "Cork": "Yielding to Soft"
     },
     "2026-12-07": {
@@ -14,7 +14,7 @@
       "Wolverhampton": "Standard"
     },
     "2026-12-08": {
-      "Fontwell Park": "Soft",
+      "Fontwell Park": "Hurdle: good to soft; chase: soft-good to soft in places",
       "Southwell": "Standard",
       "Wolverhampton": "Standard",
       "Punchestown": "Good to yielding"
