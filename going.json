@@ -1,12 +1,12 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-08T04:49:00",
+  "fetched_at": "2026-12-08T16:07:33",
   "going": {
     "2026-12-08": {
-      "Fontwell Park": "Hurdle: good to soft-good in places; chase: good to soft-soft in places",
+      "Fontwell Park": "Good to Soft (Good in places)",
       "Southwell": "Standard",
       "Wolverhampton": "Standard",
-      "Punchestown": "Good to yielding"
+      "Punchestown": "Yielding"
     },
     "2026-12-09": {
       "Leicester": "Good; home straight: good to soft",
@@ -16,9 +16,9 @@
       "Dundalk": "Standard"
     },
     "2026-12-10": {
-      "Warwick": "Good to soft",
+      "Warwick": "Good to soft-good in places",
       "Taunton": "Good to firm-good in places",
-      "Newcastle": "Good to soft-good in places",
+      "Newcastle": "Good-good to soft in places",
       "Chelmsford City": "Standard"
     },
     "2026-12-11": {
@@ -31,14 +31,21 @@
     "2026-12-12": {
       "Cheltenham": "Good",
       "Doncaster": "Good",
-      "Lingfield Park": "Good to soft-soft in places on chase course",
+      "Lingfield Park": "Good to soft",
       "Newcastle": "Standard",
-      "Wolverhampton": "Standard"
+      "Wolverhampton": "Standard",
+      "Fairyhouse": "Hurdle: yielding to soft; chase: yielding"
     },
     "2026-12-13": {
       "Carlisle": "Good to soft-good in places",
       "Southwell": "Good to soft",
-      "Wincanton": "Good to firm"
+      "Wincanton": "Good to firm",
+      "Navan": "Yielding-good to yielding in places"
+    },
+    "2026-12-14": {
+      "Lingfield Park": "Standard",
+      "Plumpton": "Good-good to soft in places",
+      "Wolverhampton": "Standard"
     }
   }
 }
