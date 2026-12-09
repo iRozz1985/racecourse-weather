@@ -1,12 +1,12 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-09T01:58:38",
+  "fetched_at": "2026-12-09T14:24:33",
   "going": {
     "2026-12-09": {
-      "Leicester": "Good; home straight: good to soft",
-      "Hexham": "Good",
+      "Leicester": "Good (Good to Soft in places)",
+      "Hexham": "Good (Good to Soft in places)",
       "Lingfield Park": "Standard",
-      "Kempton Park": "Standard to slow",
+      "Kempton Park": "Standard / Slow",
       "Dundalk": "Standard"
     },
     "2026-12-10": {
@@ -18,7 +18,7 @@
     "2026-12-11": {
       "Cheltenham": "Good",
       "Doncaster": "Good",
-      "Bangor-on-Dee": "Hurdle: good to soft; chase: soft",
+      "Bangor-on-Dee": "Hurdle: good to soft-good in places; chase: soft-good to soft in places",
       "Southwell": "Standard",
       "Dundalk": "Standard"
     },
@@ -38,8 +38,9 @@
     },
     "2026-12-14": {
       "Lingfield Park": "Standard",
-      "Plumpton": "Good-good to soft in places",
-      "Wolverhampton": "Standard"
+      "Plumpton": "Good",
+      "Wolverhampton": "Standard",
+      "Naas": "Good to yielding-yielding in places on chase course"
     }
   }
 }
