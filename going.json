@@ -1,17 +1,11 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-10T21:08:34",
+  "fetched_at": "2026-12-11T10:58:57",
   "going": {
-    "2026-12-10": {
-      "Warwick": "Good to Soft (Good in places)",
-      "Taunton": "Good to Firm (Good in places)",
-      "Newcastle": "Good (Good to Soft in places )",
-      "Chelmsford City": "Standard"
-    },
     "2026-12-11": {
-      "Cheltenham": "Good-good to soft in places",
+      "Cheltenham": "Good (Good to Soft in places)",
       "Doncaster": "Good",
-      "Bangor-on-Dee": "Hurdle: good to soft-good in places; chase: good to soft-soft in places",
+      "Bangor-on-Dee": "Good to Soft (Soft in places)",
       "Southwell": "Standard",
       "Dundalk": "Standard"
     },
@@ -24,10 +18,10 @@
       "Fairyhouse": "Hurdle: yielding to soft-yielding in places; chase: yielding"
     },
     "2026-12-13": {
-      "Wincanton": "Good to firm",
-      "Carlisle": "Good to soft-good in places",
-      "Southwell": "Good to soft",
-      "Navan": "Yielding-good to yielding in places"
+      "Wincanton": "Good to firm-good in places",
+      "Carlisle": "Good to soft-good in places on chase course",
+      "Southwell": "Good to soft-good in places",
+      "Navan": "Hurdle: yielding-yielding to soft in places; chase: yielding to soft"
     },
     "2026-12-14": {
       "Plumpton": "Good",
