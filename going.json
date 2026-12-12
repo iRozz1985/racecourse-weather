@@ -1,18 +1,11 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-11T10:58:57",
+  "fetched_at": "2026-12-12T03:59:36",
   "going": {
-    "2026-12-11": {
-      "Cheltenham": "Good (Good to Soft in places)",
-      "Doncaster": "Good",
-      "Bangor-on-Dee": "Good to Soft (Soft in places)",
-      "Southwell": "Standard",
-      "Dundalk": "Standard"
-    },
     "2026-12-12": {
       "Cheltenham": "Good-good to soft in places",
-      "Doncaster": "Good",
-      "Lingfield Park": "Good to soft-good in places on hurdle course",
+      "Doncaster": "Good (prec inspection 7.30am)",
+      "Lingfield Park": "Good to soft (prec inspection 7.30am)",
       "Newcastle": "Standard",
       "Wolverhampton": "Standard",
       "Fairyhouse": "Hurdle: yielding to soft-yielding in places; chase: yielding"
@@ -33,14 +26,19 @@
       "Wolverhampton": "Standard"
     },
     "2026-12-16": {
-      "Kempton Park": "Standard to slow",
       "Newbury": "Good",
+      "Ayr": "Soft-good to soft in places",
       "Southwell": "Standard",
-      "Dundalk": "Standard",
-      "Ayr": "Soft-good to soft in places"
+      "Kempton Park": "Standard to slow",
+      "Dundalk": "Standard"
     },
     "2026-12-17": {
-      "Punchestown": "Good to yielding-yielding in places"
+      "Catterick": "Good-good to firm in places",
+      "Chelmsford City": "Standard",
+      "Exeter": "Good-good to firm in places",
+      "Lingfield Park": "Standard",
+      "Punchestown": "Good to yielding-yielding in places",
+      "Ffos Las": "Good to soft"
     }
   }
 }
