@@ -1,13 +1,7 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-14T12:30:26",
+  "fetched_at": "2026-12-15T10:26:58",
   "going": {
-    "2026-12-14": {
-      "Lingfield Park": "Standard",
-      "Plumpton": "Good",
-      "Wolverhampton": "Standard",
-      "Naas": "Yielding"
-    },
     "2026-12-15": {
       "Wolverhampton": "Standard"
     },
@@ -19,18 +13,30 @@
       "Dundalk": "Standard"
     },
     "2026-12-17": {
-      "Lingfield Park": "Standard",
-      "Catterick": "Good-good to firm in places",
       "Exeter": "Good-good to firm in places",
+      "Catterick": "Good-good to firm in places",
+      "Ffos Las": "Good to soft",
+      "Lingfield Park": "Standard",
       "Chelmsford City": "Standard",
-      "Punchestown": "Good to yielding-yielding in places",
-      "Ffos Las": "Good to soft"
+      "Punchestown": "Good to yielding-yielding in places"
     },
     "2026-12-18": {
       "Ascot": "Good",
       "Uttoxeter": "Good to soft",
       "Southwell": "Standard",
-      "Newcastle": "Standard"
+      "Newcastle": "Standard",
+      "Dundalk": "Standard"
+    },
+    "2026-12-19": {
+      "Ascot": "Good",
+      "Haydock Park": "Good to soft-soft in places",
+      "Hereford": "Good",
+      "Newcastle": "Standard",
+      "Wolverhampton": "Standard"
+    },
+    "2026-12-20": {
+      "Fakenham": "Good-good to soft in places",
+      "Lingfield Park": "Standard"
     }
   }
 }
