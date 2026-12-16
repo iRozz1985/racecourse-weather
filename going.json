@@ -1,6 +1,6 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-16T15:43:48",
+  "fetched_at": "2026-12-16T22:50:32",
   "going": {
     "2026-12-16": {
       "Newbury": "Good (Good to Soft in places)",
@@ -10,8 +10,8 @@
       "Dundalk": "Standard"
     },
     "2026-12-17": {
-      "Exeter": "Good to firm-good in places",
-      "Catterick": "Good-good to firm in places",
+      "Exeter": "Good-good to firm in places",
+      "Catterick": "Good",
       "Ffos Las": "Good to soft-soft in places",
       "Lingfield Park": "Standard",
       "Chelmsford City": "Standard",
