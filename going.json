@@ -1,12 +1,12 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-16T04:48:57",
+  "fetched_at": "2026-12-16T15:43:48",
   "going": {
     "2026-12-16": {
-      "Newbury": "Good",
-      "Ayr": "Soft-heavy in places",
+      "Newbury": "Good (Good to Soft in places)",
+      "Ayr": "Soft (Heavy in places)",
       "Southwell": "Standard",
-      "Kempton Park": "Standard to slow",
+      "Kempton Park": "Standard / Slow",
       "Dundalk": "Standard"
     },
     "2026-12-17": {
@@ -41,6 +41,11 @@
       "Taunton": "Good to firm-good in places",
       "Wolverhampton": "Standard",
       "Musselburgh": "Good to soft-good in places"
+    },
+    "2026-12-22": {
+      "Lingfield Park": "Good-good to soft in places",
+      "Sedgefield": "Good-good to firm in places",
+      "Wolverhampton": "Standard"
     }
   }
 }
