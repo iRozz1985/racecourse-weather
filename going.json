@@ -1,6 +1,6 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-17T09:10:51",
+  "fetched_at": "2026-12-17T15:55:48",
   "going": {
     "2026-12-17": {
       "Exeter": "Good (Good to Firm in places)",
@@ -8,19 +8,19 @@
       "Ffos Las": "Good to Soft (Soft in places)",
       "Lingfield Park": "Standard",
       "Chelmsford City": "Standard",
-      "Punchestown": "Yielding to Soft"
+      "Punchestown": "Soft"
     },
     "2026-12-18": {
       "Ascot": "Good",
-      "Uttoxeter": "Good to soft",
+      "Uttoxeter": "Good to soft-soft in places",
       "Southwell": "Standard",
       "Newcastle": "Standard",
       "Dundalk": "Standard"
     },
     "2026-12-19": {
       "Ascot": "Good",
-      "Haydock Park": "Good to soft-soft in places",
-      "Hereford": "Good",
+      "Haydock Park": "Soft",
+      "Hereford": "Hurdle: good to soft-good in places; chase: good-good to soft in places",
       "Newcastle": "Standard",
       "Wolverhampton": "Standard",
       "Thurles": "Good-good to yielding in places"
@@ -36,7 +36,7 @@
       "Musselburgh": "Good to soft-good in places"
     },
     "2026-12-22": {
-      "Lingfield Park": "Good-good to soft in places",
+      "Lingfield Park": "Good to soft-soft in places",
       "Sedgefield": "Good-good to firm in places",
       "Wolverhampton": "Standard"
     }
