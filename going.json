@@ -1,10 +1,10 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-18T03:25:05",
+  "fetched_at": "2026-12-18T09:55:03",
   "going": {
     "2026-12-18": {
       "Ascot": "Good",
-      "Uttoxeter": "Good to soft-soft in places",
+      "Uttoxeter": "Soft (Good to Soft in places)",
       "Southwell": "Standard",
       "Newcastle": "Standard",
       "Dundalk": "Standard"
@@ -12,7 +12,7 @@
     "2026-12-19": {
       "Ascot": "Good",
       "Haydock Park": "Soft",
-      "Hereford": "Hurdle: good to soft-good in places; chase: good-good to soft in places",
+      "Hereford": "Good to soft",
       "Newcastle": "Standard",
       "Wolverhampton": "Standard",
       "Thurles": "Good-good to yielding in places"
