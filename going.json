@@ -1,15 +1,7 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-19T22:24:40",
+  "fetched_at": "2026-12-20T01:14:44",
   "going": {
-    "2026-12-19": {
-      "Ascot": "Good",
-      "Haydock Park": "Soft (Good to Soft in places)",
-      "Hereford": "Good to Soft (Soft in places)",
-      "Newcastle": "Standard",
-      "Wolverhampton": "Standard",
-      "Thurles": "Good (Good to Yielding in places)"
-    },
     "2026-12-20": {
       "Fakenham": "Good-good to soft in places",
       "Lingfield Park": "Standard"
@@ -27,6 +19,10 @@
     },
     "2026-12-26": {
       "Down Royal": "Hurdle: good to yielding; chase: good-good to yielding in places",
+      "Leopardstown": "Hurdle: yielding; chase: good-yielding in places",
+      "Limerick": "Yielding"
+    },
+    "2026-12-27": {
       "Leopardstown": "Hurdle: yielding; chase: good-yielding in places",
       "Limerick": "Yielding"
     }
