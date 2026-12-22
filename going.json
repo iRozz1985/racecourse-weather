@@ -1,13 +1,7 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-21T22:18:56",
+  "fetched_at": "2026-12-22T03:25:02",
   "going": {
-    "2026-12-21": {
-      "Musselburgh": "Soft",
-      "Huntingdon": "Good",
-      "Taunton": "Good",
-      "Wolverhampton": "Standard"
-    },
     "2026-12-22": {
       "Lingfield Park": "Soft",
       "Sedgefield": "Good-good to firm in places",
@@ -36,6 +30,10 @@
     },
     "2026-12-28": {
       "Leopardstown": "Hurdle: yielding; chase: good-yielding in places",
+      "Limerick": "Yielding - soft"
+    },
+    "2026-12-29": {
+      "Leopardstown": "Yielding",
       "Limerick": "Yielding - soft"
     }
   }
