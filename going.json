@@ -1,6 +1,6 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-23T10:36:47",
+  "fetched_at": "2026-12-23T17:41:00",
   "going": {
     "2026-12-26": {
       "Kempton Park": "Good-good to soft in places",
@@ -11,8 +11,8 @@
       "Fontwell Park": "Soft-good to soft in places on hurdle course",
       "Lingfield Park": "Standard",
       "Wolverhampton": "Standard",
-      "Leopardstown": "Hurdle: yielding; chase: good-yielding in places",
-      "Limerick": "Yielding",
+      "Leopardstown": "Hurdle: yielding; chase: good-good to yielding in places",
+      "Limerick": "Yielding to soft-soft in places on hurdle course",
       "Down Royal": "Hurdle: yielding-good to yielding in places; chase: good-good to yielding in places"
     },
     "2026-12-27": {
@@ -20,8 +20,8 @@
       "Wetherby": "Good to soft-good in places",
       "Hereford": "Good to soft-soft in places",
       "Wolverhampton": "Standard",
-      "Leopardstown": "Hurdle: yielding; chase: good-yielding in places",
-      "Limerick": "Yielding"
+      "Leopardstown": "Hurdle: yielding; chase: good-good to yielding in places",
+      "Limerick": "Yielding to soft-soft in places on hurdle course"
     },
     "2026-12-28": {
       "Chepstow": "Hurdle: good-good to soft in places; chase: good to soft",
@@ -32,8 +32,17 @@
       "Southwell": "Standard"
     },
     "2026-12-29": {
+      "Doncaster": "Good-good to soft in places",
+      "Newbury": "Hurdle: good to soft; chase: good",
+      "Wolverhampton": "Standard",
       "Leopardstown": "Hurdle: yielding; chase: good-yielding in places",
-      "Limerick": "Yielding to soft"
+      "Limerick": "Yielding to soft",
+      "Kelso": "Good to soft"
+    },
+    "2026-12-30": {
+      "Haydock Park": "Soft",
+      "Newcastle": "Standard",
+      "Taunton": "Good"
     }
   }
 }
