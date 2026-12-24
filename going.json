@@ -1,10 +1,10 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-24T09:41:02",
+  "fetched_at": "2026-12-24T16:56:49",
   "going": {
     "2026-12-26": {
       "Kempton Park": "Good-good to soft in places",
-      "Aintree": "Good-good to soft in places",
+      "Aintree": "Good",
       "Wetherby": "Good to soft-good in places",
       "Wincanton": "Good-good to firm in places on chase course",
       "Market Rasen": "Good to soft",
@@ -40,7 +40,7 @@
       "Limerick": "Yielding to soft"
     },
     "2026-12-30": {
-      "Haydock Park": "Soft",
+      "Haydock Park": "Soft-good to soft in places",
       "Taunton": "Good",
       "Newcastle": "Standard"
     },
