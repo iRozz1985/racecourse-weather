@@ -1,6 +1,6 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-23T22:27:16",
+  "fetched_at": "2026-12-24T02:50:56",
   "going": {
     "2026-12-26": {
       "Kempton Park": "Good-good to soft in places",
@@ -43,6 +43,9 @@
       "Haydock Park": "Soft",
       "Newcastle": "Standard",
       "Taunton": "Good"
+    },
+    "2026-12-31": {
+      "Punchestown": "Yielding to soft"
     }
   }
 }
