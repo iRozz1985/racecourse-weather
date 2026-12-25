@@ -1,14 +1,14 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-25T09:17:03",
+  "fetched_at": "2026-12-25T16:43:30",
   "going": {
     "2026-12-26": {
       "Kempton Park": "Good-good to soft in places",
       "Aintree": "Good",
-      "Wetherby": "Good to soft-good in places",
+      "Wetherby": "Good-good to soft in places",
       "Wincanton": "Good-good to firm in places on chase course",
       "Market Rasen": "Good to soft",
-      "Fontwell Park": "Chase: soft; hurdle: good to soft",
+      "Fontwell Park": "Chase: soft-good to soft in places; hurdle: good to soft-good in places",
       "Lingfield Park": "Standard",
       "Wolverhampton": "Standard",
       "Leopardstown": "Hurdle: yielding; chase: good-good to yielding in places",
@@ -17,7 +17,7 @@
     },
     "2026-12-27": {
       "Kempton Park": "Good-good to soft in places",
-      "Wetherby": "Good to soft-good in places",
+      "Wetherby": "Good-good to soft in places",
       "Hereford": "Good to soft-soft in places",
       "Wolverhampton": "Standard",
       "Leopardstown": "Hurdle: yielding; chase: good-good to yielding in places",
