@@ -1,10 +1,10 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-26T08:06:27",
+  "fetched_at": "2026-12-26T15:01:37",
   "going": {
     "2026-12-26": {
       "Kempton Park": "Good (Good to Soft in places)",
-      "Aintree": "Good",
+      "Aintree": "Soft",
       "Wetherby": "Good",
       "Wincanton": "Good",
       "Market Rasen": "Good to Soft (Good in places)",
@@ -12,24 +12,24 @@
       "Lingfield Park": "Standard",
       "Wolverhampton": "Standard",
       "Leopardstown": "Yielding",
-      "Limerick": "Yielding to Soft (Soft in places)",
-      "Down Royal": "Yielding (Good to Yielding in places )"
+      "Limerick": "Soft to Heavy",
+      "Down Royal": "Yielding"
     },
     "2026-12-27": {
       "Kempton Park": "Good-good to soft in places",
-      "Wetherby": "Good-good to soft in places",
+      "Wetherby": "Good",
       "Hereford": "Good to soft-good in places on chase course",
       "Wolverhampton": "Standard",
-      "Leopardstown": "Hurdle: yielding; chase: good-good to yielding in places",
-      "Limerick": "Yielding to soft-soft in places on hurdle course"
+      "Leopardstown": "Hurdle: yielding; chase: good to yielding",
+      "Limerick": "Soft"
     },
     "2026-12-28": {
       "Chepstow": "Hurdle: good-good to soft in places; chase: good to soft",
       "Catterick": "Good",
-      "Leicester": "Hurdle: good to soft-good in places; chase: good to firm-good in places",
+      "Leicester": "Hurdle: good-good to soft in places; chase: good to firm-good in places",
       "Southwell": "Standard",
-      "Leopardstown": "Hurdle: yielding; chase: good-yielding in places",
-      "Limerick": "Yielding to soft"
+      "Leopardstown": "Hurdle: yielding; chase: good to yielding",
+      "Limerick": "Soft"
     },
     "2026-12-29": {
       "Newbury": "Hurdle: good to soft; chase: good",
@@ -45,10 +45,20 @@
       "Newcastle": "Standard"
     },
     "2026-12-31": {
+      "Lingfield Park": "Standard",
+      "Uttoxeter": "Soft-good to soft in places",
+      "Warwick": "Good to soft-good in places",
       "Punchestown": "Yielding to soft"
     },
     "2027-01-01": {
-      "Tramore": "Hurdle: heavy-soft to heavy in places; chase: soft"
+      "Catterick": "Good",
+      "Cheltenham": "Good",
+      "Exeter": "Good",
+      "Newcastle": "Standard",
+      "Southwell": "Standard",
+      "Windsor": "Hurdle: good to soft-good in places; chase: good-good to soft in places",
+      "Tramore": "Hurdle: heavy-soft to heavy in places; chase: soft",
+      "Musselburgh": "Soft"
     }
   }
 }
