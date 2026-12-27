@@ -1,6 +1,6 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-27T16:44:49",
+  "fetched_at": "2026-12-27T21:12:39",
   "going": {
     "2026-12-27": {
       "Kempton Park": "Good to Soft (Good in places)",
@@ -32,20 +32,20 @@
       "Newcastle": "Standard"
     },
     "2026-12-31": {
-      "Lingfield Park": "Standard",
-      "Uttoxeter": "Soft",
       "Warwick": "Good to soft-good in places",
+      "Uttoxeter": "Soft",
+      "Lingfield Park": "Standard",
       "Punchestown": "Yielding to soft-soft in places"
     },
     "2027-01-01": {
-      "Catterick": "Good",
       "Cheltenham": "Good",
+      "Musselburgh": "Soft",
       "Exeter": "Good",
+      "Windsor": "Hurdle: good to soft-good in places; chase: good-good to soft in places",
+      "Catterick": "Good",
       "Newcastle": "Standard",
       "Southwell": "Standard",
-      "Windsor": "Hurdle: good to soft-good in places; chase: good-good to soft in places",
-      "Tramore": "Hurdle: heavy-soft to heavy in places; chase: soft",
-      "Musselburgh": "Soft"
+      "Tramore": "Hurdle: heavy-soft to heavy in places; chase: soft"
     }
   }
 }
