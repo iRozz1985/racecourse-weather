@@ -1,41 +1,41 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-27T09:41:04",
+  "fetched_at": "2026-12-27T16:44:49",
   "going": {
     "2026-12-27": {
       "Kempton Park": "Good to Soft (Good in places)",
       "Wetherby": "Good",
       "Hereford": "Good to Soft",
       "Wolverhampton": "Standard",
-      "Leopardstown": "Yielding",
+      "Leopardstown": "Good to Yielding",
       "Limerick": "Soft to Heavy"
     },
     "2026-12-28": {
       "Chepstow": "Hurdle: good-good to soft in places; chase: good to soft",
       "Catterick": "Good",
-      "Leicester": "Hurdle: good-good to soft in places; chase: good to firm-good in places",
+      "Leicester": "Hurdle: good to soft-good in places; chase: good-good to firm in places",
       "Southwell": "Standard",
       "Leopardstown": "Hurdle: yielding; chase: good to yielding",
-      "Limerick": "Soft"
+      "Limerick": "Chase: soft; hurdle: soft to heavy"
     },
     "2026-12-29": {
-      "Newbury": "Hurdle: good to soft; chase: good",
-      "Kelso": "Good to soft",
+      "Newbury": "Hurdle: good to soft-soft in places; chase: good-good to soft in places",
+      "Kelso": "Good to soft-soft in places",
       "Doncaster": "Good-good to soft in places",
       "Wolverhampton": "Standard",
-      "Leopardstown": "Hurdle: yielding; chase: good-yielding in places",
-      "Limerick": "Yielding to soft"
+      "Leopardstown": "Hurdle: yielding; chase: good to yielding",
+      "Limerick": "Chase: soft; hurdle: soft to heavy"
     },
     "2026-12-30": {
-      "Haydock Park": "Soft-good to soft in places",
+      "Haydock Park": "Soft",
       "Taunton": "Good",
       "Newcastle": "Standard"
     },
     "2026-12-31": {
       "Lingfield Park": "Standard",
-      "Uttoxeter": "Soft-good to soft in places",
+      "Uttoxeter": "Soft",
       "Warwick": "Good to soft-good in places",
-      "Punchestown": "Yielding to soft"
+      "Punchestown": "Yielding to soft-soft in places"
     },
     "2027-01-01": {
       "Catterick": "Good",
