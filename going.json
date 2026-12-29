@@ -1,10 +1,10 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-29T10:17:01",
+  "fetched_at": "2026-12-29T18:10:58",
   "going": {
     "2026-12-29": {
       "Newbury": "Good to Soft (Soft in Places)",
-      "Kelso": "Good to Soft (Good in places )",
+      "Kelso": "Good to Soft",
       "Doncaster": "Good",
       "Wolverhampton": "Standard",
       "Leopardstown": "Good to Yielding",
@@ -16,10 +16,10 @@
       "Newcastle": "Standard"
     },
     "2026-12-31": {
-      "Warwick": "Good to soft-good in places",
-      "Uttoxeter": "Soft",
+      "Warwick": "Hurdle: good-good to soft in places; chase: good to soft-good in places",
+      "Uttoxeter": "Soft-good to soft in places",
       "Lingfield Park": "Standard",
-      "Punchestown": "Yielding to soft-soft in places"
+      "Punchestown": "Hurdle: yielding-yielding to soft in places; chase: yielding to soft"
     },
     "2027-01-01": {
       "Cheltenham": "Good",
@@ -29,17 +29,25 @@
       "Catterick": "Good",
       "Newcastle": "Standard",
       "Southwell": "Standard",
-      "Tramore": "Hurdle: heavy-soft to heavy in places; chase: soft"
+      "Tramore": "Soft-heavy in places on hurdle course"
     },
     "2027-01-02": {
       "Lingfield Park": "Standard",
-      "Sandown Park": "Chase: good; hurdle: soft",
+      "Sandown Park": "Chase: good-good to soft in places; hurdle: soft",
       "Southwell": "Standard",
-      "Ayr": "Heavy"
+      "Wolverhampton": "Standard",
+      "Cork": "Yielding to soft",
+      "Ayr": "Heavy-soft in places"
     },
     "2027-01-03": {
       "Fakenham": "Good-good to soft in places",
-      "Plumpton": "Good-good to soft in places"
+      "Plumpton": "Good-good to soft in places",
+      "Fairyhouse": "Hurdle: good to yielding; chase: yielding to soft"
+    },
+    "2027-01-04": {
+      "Huntingdon": "Good to soft-good in places",
+      "Lingfield Park": "Standard",
+      "Wolverhampton": "Standard"
     }
   }
 }
