@@ -1,17 +1,17 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-29T02:42:36",
+  "fetched_at": "2026-12-29T10:17:01",
   "going": {
     "2026-12-29": {
-      "Newbury": "Hurdle: good to soft-soft in places; chase: good",
-      "Kelso": "Good to soft",
-      "Doncaster": "Good-good to soft in places",
+      "Newbury": "Good to Soft (Soft in Places)",
+      "Kelso": "Good to Soft (Good in places )",
+      "Doncaster": "Good",
       "Wolverhampton": "Standard",
-      "Leopardstown": "Hurdle: yielding; chase: good to yielding",
-      "Limerick": "Soft to heavy"
+      "Leopardstown": "Good to Yielding",
+      "Limerick": "Soft to Heavy"
     },
     "2026-12-30": {
-      "Haydock Park": "Soft",
+      "Haydock Park": "Soft-good to soft in places",
       "Taunton": "Good",
       "Newcastle": "Standard"
     },
