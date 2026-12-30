@@ -1,9 +1,9 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-30T04:21:39",
+  "fetched_at": "2026-12-30T12:05:02",
   "going": {
     "2026-12-30": {
-      "Haydock Park": "Chase: soft-good to soft in places; hurdle: good to soft-soft in places",
+      "Haydock Park": "Good to Soft",
       "Taunton": "Good",
       "Newcastle": "Standard"
     },
@@ -14,14 +14,14 @@
       "Punchestown": "Hurdle: yielding-yielding to soft in places; chase: yielding to soft"
     },
     "2027-01-01": {
-      "Cheltenham": "Good",
-      "Musselburgh": "Soft",
+      "Cheltenham": "Good-good to soft in places",
+      "Musselburgh": "Good to soft-soft in places",
       "Exeter": "Good",
-      "Windsor": "Hurdle: good to soft-good in places; chase: good-good to soft in places",
+      "Windsor": "Good-good to soft in places",
       "Catterick": "Good",
       "Newcastle": "Standard",
       "Southwell": "Standard",
-      "Tramore": "Soft-heavy in places on hurdle course"
+      "Tramore": "Soft-soft to heavy in places on hurdle course"
     },
     "2027-01-02": {
       "Lingfield Park": "Standard",
