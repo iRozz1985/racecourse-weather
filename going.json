@@ -1,13 +1,7 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2026-12-31T21:39:27",
+  "fetched_at": "2027-01-01T02:20:07",
   "going": {
-    "2026-12-31": {
-      "Warwick": "Good to Soft",
-      "Uttoxeter": "Soft (Heavy in places)",
-      "Lingfield Park": "Standard",
-      "Punchestown": "Soft"
-    },
     "2027-01-01": {
       "Cheltenham": "Good",
       "Musselburgh": "Soft-good to soft in places (inspection 6.30am)",
