@@ -1,16 +1,16 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2027-01-01T02:20:07",
+  "fetched_at": "2027-01-01T09:58:22",
   "going": {
     "2027-01-01": {
-      "Cheltenham": "Good",
-      "Musselburgh": "Soft-good to soft in places (inspection 6.30am)",
-      "Exeter": "Good",
-      "Windsor": "Chase: good-good to soft in places; hurdle: good to soft-good in places",
-      "Catterick": "Good",
+      "Musselburgh": "Soft (Good to Soft in places)",
+      "Exeter": "Good (Good to Soft in places)",
+      "Windsor": "Good to Soft",
       "Newcastle": "Standard",
       "Southwell": "Standard",
-      "Tramore": "Soft-soft to heavy in places on hurdle course (prec inspection 8am)"
+      "Tramore": "Heavy",
+      "Cheltenham": "Good to Soft (Good in places)",
+      "Catterick": "Good"
     },
     "2027-01-02": {
       "Lingfield Park": "Standard",
