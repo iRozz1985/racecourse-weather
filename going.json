@@ -1,28 +1,28 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2027-01-01T09:58:22",
+  "fetched_at": "2027-01-01T17:57:52",
   "going": {
     "2027-01-01": {
+      "Windsor": "Good to Soft",
       "Musselburgh": "Soft (Good to Soft in places)",
       "Exeter": "Good (Good to Soft in places)",
-      "Windsor": "Good to Soft",
       "Newcastle": "Standard",
       "Southwell": "Standard",
-      "Tramore": "Heavy",
+      "Tramore": "Soft (Soft to Heavy in places)",
       "Cheltenham": "Good to Soft (Good in places)",
       "Catterick": "Good"
     },
     "2027-01-02": {
       "Lingfield Park": "Standard",
-      "Sandown Park": "Chase: good-good to soft in places; hurdle: soft",
+      "Ayr": "Soft-heavy in places",
       "Southwell": "Standard",
       "Wolverhampton": "Standard",
       "Cork": "Yielding to soft",
-      "Ayr": "Soft-heavy in places"
+      "Sandown Park": "Chase: good-good to soft in places; hurdle: soft"
     },
     "2027-01-03": {
-      "Fakenham": "Good-good to soft in places",
-      "Plumpton": "Good-good to soft in places",
+      "Fakenham": "Good-good to soft in places (prec inspection noon saturday)",
+      "Plumpton": "Good to soft-good in places",
       "Fairyhouse": "Hurdle: good to yielding; chase: yielding to soft"
     },
     "2027-01-04": {
@@ -41,6 +41,9 @@
       "Wetherby": "Good-good to soft in places"
     },
     "2027-01-07": {
+      "Chelmsford City": "Standard",
+      "Southwell": "Standard",
+      "Taunton": "Good",
       "Clonmel": "Yielding to soft"
     }
   }
