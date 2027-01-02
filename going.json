@@ -1,6 +1,6 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2027-01-02T10:59:31",
+  "fetched_at": "2027-01-02T17:16:53",
   "going": {
     "2027-01-02": {
       "Lingfield Park": "Standard",
@@ -11,9 +11,9 @@
       "Sandown Park": "Chase: good-good to soft in places; hurdle: soft"
     },
     "2027-01-03": {
-      "Fakenham": "Good-good to soft in places (prec inspection noon saturday)",
-      "Plumpton": "Good to soft (prec inspection 8am)",
-      "Fairyhouse": "Hurdle: yielding-good to yielding in places; chase: soft-yielding to soft in places"
+      "Plumpton": "Good to soft-soft in places (prec inspection 8am)",
+      "Fairyhouse": "Hurdle: yielding-good to yielding in places; chase: soft-yielding to soft in places (inspection 8am)",
+      "Fakenham": "Good-good to soft in places (prec inspection noon saturday)"
     },
     "2027-01-04": {
       "Huntingdon": "Good to soft",
@@ -21,20 +21,26 @@
       "Wolverhampton": "Standard"
     },
     "2027-01-05": {
+      "Musselburgh": "Soft-good to soft in places",
       "Southwell": "Good to soft-good in places",
-      "Wolverhampton": "Standard",
-      "Musselburgh": "Soft-good to soft in places"
+      "Wolverhampton": "Standard"
     },
     "2027-01-06": {
-      "Kempton Park": "Standard to slow",
+      "Wetherby": "Good-good to soft in places",
       "Lingfield Park": "Standard",
-      "Wetherby": "Good-good to soft in places"
+      "Kempton Park": "Standard to slow"
     },
     "2027-01-07": {
-      "Chelmsford City": "Standard",
-      "Southwell": "Standard",
       "Taunton": "Good",
+      "Southwell": "Standard",
+      "Chelmsford City": "Standard",
       "Clonmel": "Yielding to soft"
+    },
+    "2027-01-08": {
+      "Fontwell Park": "Chase: soft; hurdle: good to soft",
+      "Lingfield Park": "Standard",
+      "Newcastle": "Standard",
+      "Wolverhampton": "Standard"
     }
   }
 }
