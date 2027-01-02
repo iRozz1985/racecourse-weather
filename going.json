@@ -1,17 +1,7 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2027-01-01T23:15:45",
+  "fetched_at": "2027-01-02T03:34:06",
   "going": {
-    "2027-01-01": {
-      "Windsor": "Good to Soft",
-      "Musselburgh": "Soft (Good to Soft in places)",
-      "Exeter": "Good (Good to Soft in places)",
-      "Newcastle": "Standard",
-      "Southwell": "Standard",
-      "Tramore": "Soft (Soft to Heavy in places)",
-      "Cheltenham": "Good to Soft (Good in places)",
-      "Catterick": "Good"
-    },
     "2027-01-02": {
       "Lingfield Park": "Standard",
       "Ayr": "Soft-heavy in places",
