@@ -1,22 +1,22 @@
 {
   "source": "https://www.sportinglife.com/racing/going",
-  "fetched_at": "2027-01-02T03:34:06",
+  "fetched_at": "2027-01-02T10:59:31",
   "going": {
     "2027-01-02": {
       "Lingfield Park": "Standard",
-      "Ayr": "Soft-heavy in places",
+      "Ayr": "Soft (Heavy in places)",
       "Wolverhampton": "Standard",
       "Southwell": "Standard",
-      "Cork": "Yielding to soft",
+      "Cork": "Soft (Yielding to Soft in places)",
       "Sandown Park": "Chase: good-good to soft in places; hurdle: soft"
     },
     "2027-01-03": {
       "Fakenham": "Good-good to soft in places (prec inspection noon saturday)",
-      "Plumpton": "Good to soft-good in places",
-      "Fairyhouse": "Hurdle: good to yielding; chase: yielding to soft"
+      "Plumpton": "Good to soft (prec inspection 8am)",
+      "Fairyhouse": "Hurdle: yielding-good to yielding in places; chase: soft-yielding to soft in places"
     },
     "2027-01-04": {
-      "Huntingdon": "Good to soft-good in places",
+      "Huntingdon": "Good to soft",
       "Lingfield Park": "Standard",
       "Wolverhampton": "Standard"
     },
